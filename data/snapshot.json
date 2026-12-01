@@ -1,18 +1,18 @@
 {
- "validado_em": "2026-11-27",
+ "validado_em": "2026-12-01",
  "indicadores": {
   "dbgg_pct": {
-   "valor": 82.95,
-   "ref": "2026-09",
-   "publicado": "2026-10-29",
+   "valor": 83.7,
+   "ref": "2026-10",
+   "publicado": "2026-12-01",
    "periodicidade_dias": 31,
    "fonte": "Banco Central — SGS 13762",
    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/1?formato=json"
   },
   "dbgg_rs_mi": {
-   "valor": 11113782.53,
-   "ref": "2026-09",
-   "publicado": "2026-10-29",
+   "valor": 11268267.83,
+   "ref": "2026-10",
+   "publicado": "2026-12-01",
    "periodicidade_dias": 31,
    "fonte": "Banco Central — SGS 13761"
   },
@@ -25,16 +25,16 @@
    "proxima_reuniao": "2026-11-04"
   },
   "nfsp_nominal_12m_pct": {
-   "valor": 9.52,
-   "ref": "2026-09",
-   "publicado": "2026-10-29",
+   "valor": 9.43,
+   "ref": "2026-10",
+   "publicado": "2026-12-01",
    "periodicidade_dias": 31,
    "fonte": "Banco Central — SGS 5727"
   },
   "nfsp_primario_12m_pct": {
-   "valor": 0.52,
-   "ref": "2026-09",
-   "publicado": "2026-10-29",
+   "valor": 0.4,
+   "ref": "2026-10",
+   "publicado": "2026-12-01",
    "periodicidade_dias": 31,
    "fonte": "Banco Central — SGS 5793"
   },
@@ -219,7 +219,8 @@
     81.95,
     82.55,
     82.93,
-    82.95
+    82.95,
+    83.7
    ]
   },
   "nfsp_nominal_pct": {
@@ -354,7 +355,8 @@
     9.99,
     9.35,
     9.48,
-    9.52
+    9.52,
+    9.43
    ]
   },
   "nfsp_primario_pct": {
@@ -489,7 +491,8 @@
     1.19,
     0.67,
     0.62,
-    0.52
+    0.52,
+    0.4
    ]
   },
   "selic_efetiva": {
